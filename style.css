@@ -1,0 +1,30 @@
+table{
+    width: 60%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+    color: rgb(13, 17, 21);
+    text-indent: 2cm;
+    text-transform: uppercase;
+}
+tr:nth-child(odd){
+    background-color: pink;
+}
+tr:nth-child(even){
+    background-color: lightblue;
+}
+th{
+    background-color: rgb(108, 80, 46);
+    color: azure;
+}
+a:link{
+    color: blue;
+}
+a:visited{
+    color:red;
+}
